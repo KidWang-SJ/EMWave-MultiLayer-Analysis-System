@@ -23,7 +23,20 @@ An interactive desktop application for simulating electromagnetic wave propagati
 
 ## Screenshots
 
-*(Screenshots can be added here)*
+### Main Interface
+![Main Interface](主界面.png)
+
+### Spectrum Response & Smith Chart
+![Spectrum Response](频谱响应.png)
+
+### 2D Waveform Simulation
+![2D Waveform](二维波形模拟.png)
+
+### 3D View
+![3D View](3D视图.png)
+
+### Interface Coefficients
+![Interface Coefficients](界面系数.png)
 
 ---
 
